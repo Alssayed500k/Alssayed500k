@@ -44,8 +44,8 @@ A lightweight, highly reusable C++ template library that implements foundational
 
 ## 📊 GitHub Stats
 
-![Anwer's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Alssayed500k&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Alssayed500k&layout=compact&theme=radical)
+![Anwer's GitHub Stats](https://github-readme-stats-one-bice.vercel.app/api?username=Alssayed500k&show_icons=true&theme=radical)
+![Top Langs](https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=Alssayed500k&layout=compact&theme=radical)
 
 ---
 
